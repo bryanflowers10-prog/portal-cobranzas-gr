@@ -2,3 +2,7 @@
 [26/11/2026 12:07:36] Error general procesando comprobante: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
 [26/11/2026 12:09:06] Error general procesando comprobante: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
 [22/12/2026 09:40:28] Error general procesando comprobante: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[29/12/2026 10:51:59] Error general procesando comprobante: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[29/12/2026 10:55:11] Error general procesando comprobante: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[30/12/2026 09:58:05] Error general procesando comprobante: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[30/12/2026 10:46:30] Error general procesando comprobante: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))

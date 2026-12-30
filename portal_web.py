@@ -130,7 +130,7 @@ with tab_cliente:
         
         col1, col2 = st.columns(2)
         with col1:
-            mz_lote_input = st.text_input("🏡 2. Manzana y Lote:", placeholder="Ej: U-9 o B-5")
+            mz_lote_input = st.text_input("🏡 2. Manzana y Lote:", placeholder="Ej: A1 o A-1")
         with col2:
             dni_input = st.text_input("🪪 3. DNI del Titular:", max_chars=12, placeholder="Ingrese su DNI")
             
